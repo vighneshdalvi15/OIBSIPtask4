@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  margin: 0;
+  background:
+    linear-gradient(120deg, rgba(99,102,241,0.25), transparent 60%),
+    linear-gradient(300deg, rgba(236,72,153,0.25), transparent 60%),
+    #020617;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-wrapper {
+  width: 100%;
+  max-width: 410px;
+}
+
+.auth-card {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 18px;
+  padding: 34px;
+  box-shadow:
+    0 30px 60px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  animation: rise 0.5s ease;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.auth-card h3 {
+  font-weight: 700;
+  font-size: 24px;
+  margin-bottom: 6px;
+  background: linear-gradient(90deg, #6366f1, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.auth-card p {
+  font-size: 14px;
+  color: #64748b;
+}
+
+input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-top: 14px;
+  border-radius: 10px;
+  border: 1.5px solid #e2e8f0;
+  font-size: 15px;
+  color: #0f172a;
+  background: #f8fafc;
+  transition: all 0.25s ease;
+}
+
+input::placeholder {
+  color: #94a3b8;
+}
+
+input:focus {
+  border-color: #6366f1;
+  background: #ffffff;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.18);
+}
+
+button {
+  width: 100%;
+  margin-top: 26px;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #6366f1, #ec4899);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 10px 22px rgba(99, 102, 241, 0.35);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 30px rgba(236, 72, 153, 0.35);
+}
+
+.switch {
+  margin-top: 20px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.switch span {
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(90deg, #6366f1, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.switch span:hover {
+  text-decoration: underline;
+}
+
+.error {
+  font-size: 12px;
+  margin-top: 4px;
+  color: #dc2626;
+}
+
+.strength {
+  height: 6px;
+  width: 100%;
+  border-radius: 6px;
+  margin-top: 8px;
+  background: #e5e7eb;
+  overflow: hidden;
+}
+
+#dashboard {
+  text-align: center;
+}
+
+#dashboard h3 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+#dashboard button {
+  margin-top: 34px;
+}
+
+.d-none {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 26px;
+  }
+}
